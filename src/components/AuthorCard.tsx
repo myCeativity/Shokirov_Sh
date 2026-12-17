@@ -85,7 +85,7 @@ export default function AuthorCard() {
                 className="text-xl md:text-2xl font-bold mb-1 leading-tight"
                 style={{ color: C.primary }}
               >
-                Sirojiddinova D
+                Sirojidinova D
               </h2>
               <p
                 className="text-sm md:text-base font-medium mb-4"

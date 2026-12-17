@@ -189,15 +189,14 @@ export default function TadqiqotPage() {
                 className="text-4xl md:text-5xl font-bold leading-tight mb-5"
                 style={{ color: C.white }}
               >
-                Raqamli muloqotning
-                <span style={{ color: C.gold }}> o'zbekcha lug'ati</span>
+                O'zbek va ingiliz muloqot xulqida
+                <span style={{ color: C.gold }}> modallik</span>
               </h1>
               <p
                 className="text-lg leading-relaxed mb-8"
                 style={{ color: C.whiteSoft }}
               >
-                Kuzatuv, so'rovnoma va lug'aviy manbalar asosida media
-                birliklarining ma'nosini o'rganamiz.
+                Muloqotta modallikni qay darajada ishlatasz
               </p>
 
               {/* Ijtimoiy tarmoqlar */}

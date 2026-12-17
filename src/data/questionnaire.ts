@@ -236,13 +236,13 @@ export const QUESTIONS: Question[] = [
 // Bo'limlar bo'yicha guruhlash (UI uchun)
 export const SECTIONS = [
   {
-    id: "Muloqot odatlari",
-    label: "Muloqot odatlari",
+    id: "Modal fe'l (uzb)",
+    label: "Modal fe'l (uzb)",
     desc: "Platforma, media turi va reaksiyalar",
   },
   {
-    id: "Ma'no va kontekst",
-    label: "Ma'no va kontekst",
+    id: "Modal verb (eng)",
+    label: "Modal verb (eng)",
     desc: "Suhbat, talqin va tushunmovchiliklar",
   },
   {

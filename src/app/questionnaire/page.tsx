@@ -160,15 +160,24 @@ export default function QuestionnairePage() {
       {
         num: "01",
         icon: FaComments,
-        title: "Muloqot odatlari",
+        title: "Modal fe'l (uzb)",
         desc: "Platforma, media turi va reaksiyalar",
         color: C.accent,
       },
       {
         num: "02",
         icon: FaBrain,
-        title: "Ma'no va kontekst",
-        desc: "Suhbat, talqin va tushunmovchiliklar",
+        title: "Modal verb (eng)",
+        desc: `Modal Verb	Main Meanings	Example Sentences
+can	Ability, permission, possibility	She can speak three languages. / Can I open the window?
+could	Past ability, polite request, possibility	I could swim when I was six. / Could you help me?
+may	Formal permission, possibility	May I come in? / It may rain later.
+might	Weaker possibility, tentative suggestion	We might visit Samarkand next week.
+must	Strong obligation, logical deduction	You must wear a seatbelt. / She must be tired after the trip.
+shall	Formal offer/suggestion (mostly I/we), formal rules	Shall we begin? / The tenant shall pay on the first.
+should	Advice, recommendation, expectation	You should get some rest. / The train should arrive soon.
+will	Future intention, promise, prediction, offer	I will call you tonight. / Will you hold this for a moment?
+would	Hypothetical situations, polite requests, past habits	I would love to join you. / He would read for hours every evening.`,
         color: C.gold,
       },
     ];
@@ -182,18 +191,6 @@ export default function QuestionnairePage() {
         >
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 md:pt-28 relative z-10">
             <div className="max-w-3xl">
-              <span
-                className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-6"
-                style={{
-                  backgroundColor: "rgba(245,158,11,0.15)",
-                  color: C.gold,
-                  border: `1px solid ${C.goldSoft}`,
-                }}
-              >
-                <FaClipboardList className="text-xs" />
-                Sizning tanlovingiz
-              </span>
-
               <h1
                 className="text-4xl md:text-5xl font-bold leading-tight mb-4"
                 style={{ color: C.white }}
@@ -280,10 +277,10 @@ export default function QuestionnairePage() {
               className="text-2xl md:text-3xl font-bold mt-2 mb-2"
               style={{ color: C.primary }}
             >
-              Media va kundalik muloqot
+              O'zbek va ingiliz muloqot xulqida modallik
             </h2>
             <p className="text-base leading-relaxed text-slate-600 max-w-2xl">
-              Raqamli suhbatda belgilarni qanday ishlatasiz va tushunasiz?
+              Muloqotta modallikni qay darajada ishlatasz
             </p>
           </div>
 
